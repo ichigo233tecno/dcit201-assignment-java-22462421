@@ -2,7 +2,7 @@
 
 A four-part object-oriented programming project covering encapsulation, inheritance, polymorphism, and abstraction.
 
-**Repository:** https://github.com/your-ichigo233tecno/dcit201-assignment1-java-22462421
+Repository:https://github.com/ichigo233tecno/dcit201-assignment-java-22462421
 
 ## Repository Structure
 - `q1-encapsulation/` — `MoMoWallet.java`, `WalletTest.java`
