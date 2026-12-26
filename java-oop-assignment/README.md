@@ -2,10 +2,7 @@
 
 A four-part object-oriented programming project covering encapsulation, inheritance, polymorphism, and abstraction.
 
-## Before Submitting
-1. Replace `Your Name` and `Your Student ID` in the header comment at the top of every `.java` file.
-2. Double-check any specific method names, formulas, or edge cases from your course rubric and adjust if needed.
-3. Compile and run each question folder to verify the output.
+
 
 ## Repository Structure
 - `q1-encapsulation/` — `MoMoWallet.java`, `WalletTest.java`
